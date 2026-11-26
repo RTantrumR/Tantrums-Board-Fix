@@ -1,0 +1,13 @@
+Tantrum's Board Fix
+Copyright 2026 TantrumUA(RTantrumR)
+
+Licensed under the Apache License, Version 2.0 (see LICENSE). This covers the code, scripts and documentation
+in this repository; it does not cover the following:
+
+- Blizzard Entertainment material. Hearthstone, Battlegrounds and Blizzard Entertainment are trademarks or
+  registered trademarks of Blizzard Entertainment, Inc. The plugin runs inside the user's own Hearthstone
+  installation; nothing of the game is included here, and no rights in it are claimed or granted.
+- Third-party components the installer bundles (BepInEx, Unity Doorstop, HarmonyX, MonoMod, Mono.Cecil, the
+  Mono class libraries, UniTask) remain under their own licenses; see installer/licenses/.
+
+This project is not affiliated with, endorsed or sponsored by Blizzard Entertainment, Inc.
