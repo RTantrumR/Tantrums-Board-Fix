@@ -1,13 +1,13 @@
 # Tantrum's Board Fix
 
-Your minions stay where you put them in the Battlegrounds shop.
+Your minions stay where you put them on the Battlegrounds board.
 
 Out of the box, Hearthstone moves the cards on your board one by one as the server's updates come in, so the board
-jumps around while you buy, drop and reorder. A magnetic minion is the worst case: for a moment it is placed at the far
-left before it merges, and a few magnetics in a row reshuffle the whole board. This mod keeps the board in one steady
+jumps around while you buy, drop and reorder. A magnetic minion is the worst case: for a moment it flies to the far
+side before it merges, and a few magnetics in a row reshuffle the whole board. This mod keeps the board in one steady
 order and moves it once, after the server has answered.
 
-- Only your own board, only in the Battlegrounds shop. The combat phase and every other mode are untouched.
+- Only your own board, while you buy and place minions. The combat phase and every other mode are untouched.
 - If anything goes wrong inside the fix, it switches itself off until the game restarts, and the game behaves as it
   always did.
 
