@@ -35,6 +35,10 @@ To turn the fix off without uninstalling, set `FixEnabled = false` in `BepInEx\c
 An unofficial, client-side mod, not supported by Blizzard. It only changes what you see on your own screen: it plays
 nothing for you, shows nothing the game doesn't already show, and sends nothing anywhere.
 
+The first fix for this bug was "Nomi Can't Dance", part of [Nomi's Kitchen](https://github.com/RainWritesCode/NomisKitchenHDT).
+It was studied separately and this fix was written from scratch against the game's own code: a smaller, open-source
+approach that uses none of its code.
+
 Copyright 2026 TantrumUA(RTantrumR). Licensed under the [Apache License 2.0](LICENSE); see [NOTICE](NOTICE).
 Built on [BepInEx](https://github.com/BepInEx/BepInEx) and [HarmonyX](https://github.com/BepInEx/HarmonyX).
 
